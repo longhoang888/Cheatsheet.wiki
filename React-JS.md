@@ -1,4 +1,4 @@
-avaScript modules, imports - exports
+JavaScript modules, imports - exports
 Before you start creating the next great app, let’s explore a little more about modules.
 
 Modules can help you to save and access your code in a more structured way, and in this reading, you'll learn about some foundational concepts of working with JavaScript modules.
